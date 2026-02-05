@@ -6,7 +6,17 @@ It supports:
 - Launching its own browser with Playwright.
 - AI-based selection using OpenAI Responses API
 
+## Preview
+
+![Placeholder preview](static/img/image.png)
+
 ## 1) Setup
+
+Make a .env file with your OpenAI API key:
+
+```bash
+OPENAI_API_KEY=your-api-key-here
+```
 
 ```bash
 python3 -m venv .venv
